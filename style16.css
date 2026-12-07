@@ -1,0 +1,17 @@
+a:hover { 
+    color: red;
+ }
+
+li:first-child { 
+    font-weight: bold;
+ }
+.badge::before { 
+        content: "★ "; 
+        color: orange; 
+    }
+.badge::after { 
+        content: " (New)"; 
+        color: green; 
+        font-size: 0.9em; 
+    }
+
