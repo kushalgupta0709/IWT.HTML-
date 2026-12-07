@@ -1,0 +1,10 @@
+.nav { 
+    display: flex;
+     gap: 15px;
+     }
+    
+     .box { 
+        width: 200px; 
+        padding: 10px;
+         background-color: #f0f0f0; 
+    }
