@@ -1,0 +1,27 @@
+
+body { 
+    color: #333;
+     font-family: sans-serif;
+     } 
+    
+    
+p { 
+    color: blue;
+ } 
+
+ .info{ 
+    color: green;
+ } 
+    
+#student { 
+    color: crimson;
+ } 
+
+input[type="text"] {
+     border: 2px solid teal;
+     } 
+
+div p { 
+    text-decoration: underline;
+}
+ 
